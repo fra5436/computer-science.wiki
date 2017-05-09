@@ -1,0 +1,9 @@
+# Welcome to the computer-science wiki!
+
+## Learn with challenge
+
+http://pushpopchallenge.com/?rid=43 : apprendre a coder en dessinant
+
+> PushPopChallenge
+Your Creative Coding Work Out - Learn to code while having fun
+Get a weekly challenge with a lesson in your inbox
