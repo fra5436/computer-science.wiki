@@ -12,3 +12,7 @@ Get a weekly challenge with a lesson in your inbox
 ## Tuto python
 
 https://pythonprogramming.net/ : des tutos cool python
+
+## Plein de PDF multi topic
+
+https://github.com/tpn/pdfs
