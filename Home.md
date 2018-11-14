@@ -16,3 +16,5 @@ https://pythonprogramming.net/ : des tutos cool python
 ## Plein de PDF multi topic
 
 https://github.com/tpn/pdfs
+
+## Cours gratuit deep learning et reseau de neurones
